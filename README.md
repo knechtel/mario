@@ -11,7 +11,7 @@ Ajude o Pip a atravessar a fase, desviar dos inimigos, juntar moedas e chegar at
 ## Instalação
 
 ```bash
-cd ~/Documents/code/mario
+
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 ```
